@@ -15,6 +15,25 @@ export interface FishingReport {
 
 export const fishingReports: FishingReport[] = [
   {
+    slug: 'flamingo-redfish-snook-tripletail-fishing-report-june-20-2026',
+    title: 'Flamingo Fishing Report: Tailing Redfish at First Light – June 20, 2026',
+    date: 'June 20, 2026',
+    datePublished: '2026-06-20',
+    summary:
+      'An early low incoming tide put redfish on the tail near Flamingo — cooperative fish, a missed-hookset-then-ate moment that almost never happens, and 6 reds, 2 snook, and a small tripletail before the summer heat shut it down.',
+    location: 'Flamingo, Everglades National Park',
+    targetSpecies: ['Redfish', 'Snook', 'Tripletail'],
+    conditions: 'Hot, sunny, 7–10 mph south wind, low incoming tide early',
+    image: '/images/JohnBigRed06202026.jpeg',
+    imageAlt: 'Angler holding a redfish caught on the tailing flat at first light near Flamingo',
+    relatedPages: [
+      { href: '/flamingo-fishing-charter', label: 'Flamingo Fishing Charter' },
+      { href: '/backcountry-fishing-everglades', label: 'Backcountry Fishing Charter' },
+      { href: '/everglades-snook-fishing', label: 'Everglades Snook Fishing Guide' },
+      { href: '/best-time-to-fish-flamingo', label: 'Best Time to Fish Flamingo' },
+    ],
+  },
+  {
     slug: 'flamingo-snook-redfish-fishing-report-june-6-2026',
     title: 'Flamingo Fishing Report: Snook & Redfish on the Falling Tide – June 6, 2026',
     date: 'June 6, 2026',
