@@ -26,12 +26,11 @@ const BLOCKS = [
   },
   {
     eyebrow: 'What we target',
-    title: 'Tarpon, bonefish, snook & redfish',
+    title: 'Tarpon, snook & redfish',
     body:
-      'Every trip is wrapped around quality fish, not numbers. If you’re after a specific species — a permit on the flats or your first tarpon on fly — tell us when you book and we’ll build the day around it.',
+      'Every trip is wrapped around quality fish, not numbers. If you’re after a specific species — a snook in the mangroves or your first tarpon on fly — tell us when you book and we’ll build the day around it.',
     items: [
       'Tarpon — migratory & resident',
-      'Bonefish on hard sand and turtle grass',
       'Snook in mangroves & creek mouths',
       'Redfish on the bay banks',
     ],

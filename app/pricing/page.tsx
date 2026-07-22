@@ -12,11 +12,11 @@ import type { FAQItem } from '@/lib/seo';
 export const metadata: Metadata = {
   title: 'Fishing Charter Prices | Keys Time Charters',
   description:
-    'Florida Keys and Flamingo fishing charter pricing — 4-hour $600, 6-hour $700, 8-hour $800. Private trips, all gear included. Call to check availability.',
+    'Florida Keys and Flamingo fishing charter pricing — 4-hour $650, 6-hour $800, 8-hour $900. Private trips, all gear included. Call to check availability.',
   alternates: { canonical: `${site.url}/pricing` },
   openGraph: {
     title: 'Fishing Charter Prices | Keys Time Charters',
-    description: '4-hour $600, 6-hour $700, 8-hour $800 — private fishing charters in the Florida Keys and Flamingo.',
+    description: '4-hour $650, 6-hour $800, 8-hour $900 — private fishing charters in the Florida Keys and Flamingo.',
     url: `${site.url}/pricing`,
   },
   keywords: ['florida keys fishing charter prices', 'flamingo fishing charter cost', 'everglades fishing charter rates', 'how much does a fishing charter cost florida keys'],
@@ -25,20 +25,20 @@ export const metadata: Metadata = {
 const TRIPS_PRICING = [
   {
     label: '4-Hour Trip',
-    price: '$600',
+    price: '$650',
     ideal: 'First-timers, families, or a tight morning window',
     description: 'A focused half-day hitting one area hard. Ideal for early risers who want to be off the water before the heat sets in.',
   },
   {
     label: '6-Hour Trip',
-    price: '$700',
+    price: '$800',
     ideal: 'Best for covering more water and working multiple species',
     description: 'The sweet spot. Enough time to run spots, adjust to the conditions, and give the fish a real chance to cooperate.',
     featured: true,
   },
   {
     label: '8-Hour Trip',
-    price: '$800',
+    price: '$900',
     ideal: 'Serious anglers and full-day explorers',
     description: 'A full day on the water. Best for targeting migratory tarpon, covering multiple fisheries, or just not wanting the trip to end.',
   },
@@ -146,6 +146,16 @@ export default function PricingPage() {
                   <CallToBook className={`mt-8 text-center ${'featured' in trip && trip.featured ? 'btn-outline-white' : 'btn-primary'}`} />
                 </div>
               ))}
+            </div>
+
+            <div className="mt-10 flex flex-col items-start justify-between gap-4 rounded-2xl border border-ink-100 bg-white p-6 shadow-card sm:flex-row sm:items-center">
+              <div>
+                <p className="text-sm font-semibold uppercase tracking-widest text-flats-600">Lobster Bullynetting Charter</p>
+                <p className="mt-1 text-sm text-ink-600">$600 for a 4-hour private trip, 8 PM–12 AM, departing Key Biscayne — mini-season and regular season.</p>
+              </div>
+              <a href="/lobster-bullynetting-charter" className="btn-outline shrink-0">
+                See the trip →
+              </a>
             </div>
           </div>
         </section>

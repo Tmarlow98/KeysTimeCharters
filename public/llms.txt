@@ -7,14 +7,14 @@ Keys Time Charters is a private fishing charter service run by Captain Tyler Mar
 - Captain: Tyler Marlow — USCG-licensed, CUA permit holder for Everglades National Park, third season guiding out of Flamingo
 - Trip style: Private only — no shared trips, one group per day
 - Techniques: Light tackle, paddle tail lures, fly fishing, bait fishing
-- Target species: Tarpon, snook, redfish, bonefish, sea trout
+- Target species: Tarpon, snook, redfish, sea trout
 - Service area: Florida Keys, Flamingo, Florida Bay, Everglades National Park
 
 ## Pricing
 
-- 4-hour trip: $600 (up to 2 anglers)
-- 6-hour trip: $700 (up to 2 anglers)
-- 8-hour trip: $800 (up to 2 anglers)
+- 4-hour trip: $650 (up to 2 anglers)
+- 6-hour trip: $800 (up to 2 anglers)
+- 8-hour trip: $900 (up to 2 anglers)
 - Third angler: +$100
 - All trips include rods, reels, tackle, bait, fuel, fishing license, and fish cleaning
 
@@ -29,7 +29,7 @@ Keys Time Charters is a private fishing charter service run by Captain Tyler Mar
 ### Trip Pages
 - / — Homepage; overview of charters, service areas, target species, and booking
 - /flamingo-fishing-charter — Private backcountry fishing out of Flamingo in Everglades National Park; tarpon (April–July), snook (year-round), redfish, sea trout
-- /florida-keys-flats-fishing — Sight-fishing on the Florida Keys flats; tarpon (April–July, 100+ lbs), snook, redfish, bonefish
+- /florida-keys-flats-fishing — Sight-fishing on the Florida Keys flats; tarpon (April–July, 100+ lbs), snook, redfish
 - /backcountry-fishing-everglades — Mixed-bag fishing across Florida Bay; redfish, snook, sea trout in skinny water
 
 ### Information Pages

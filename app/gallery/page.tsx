@@ -8,11 +8,11 @@ import { site } from '@/lib/site';
 export const metadata: Metadata = {
   title: 'Photo Gallery | Keys Time Charters',
   description:
-    'Photos from recent fishing charters in the Florida Keys and Flamingo — tarpon, bonefish, redfish, snook, and the backcountry waters we fish.',
+    'Photos from recent fishing charters in the Florida Keys and Flamingo — tarpon, redfish, snook, and the backcountry waters we fish.',
   alternates: { canonical: `${site.url}/gallery` },
   openGraph: {
     title: 'Photo Gallery | Keys Time Charters',
-    description: 'Tarpon, bonefish, redfish, and snook from recent Florida Keys and Flamingo charters.',
+    description: 'Tarpon, redfish, and snook from recent Florida Keys and Flamingo charters.',
     url: `${site.url}/gallery`,
     images: [{ url: '/images/hero-flats.jpg', width: 1600, alt: 'Florida Keys fishing charter gallery' }],
   },

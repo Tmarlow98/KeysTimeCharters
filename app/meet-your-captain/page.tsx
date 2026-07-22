@@ -193,7 +193,7 @@ export default function MeetYourCaptainPage() {
                 },
                 {
                   technique: 'Fly Fishing',
-                  body: 'Sight-casting to bonefish, tarpon, and redfish on the flats. Tyler can position the skiff for quality shots whether you\'re a seasoned fly angler or picking up a fly rod for the first time.',
+                  body: 'Sight-casting to tarpon, snook, and redfish on the flats. Tyler can position the skiff for quality shots whether you\'re a seasoned fly angler or picking up a fly rod for the first time.',
                 },
                 {
                   technique: 'Bait Fishing',

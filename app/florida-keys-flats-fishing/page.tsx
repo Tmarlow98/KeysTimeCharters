@@ -86,7 +86,7 @@ export default function KeysFlatsPage() {
               <a href={site.emailHref} className="btn-secondary">Email Us</a>
             </div>
             <p className="mt-3 text-sm text-white/60">
-              Starting at $600 for a 4-hour private trip —{' '}
+              Starting at $650 for a 4-hour private trip —{' '}
               <a href="/pricing" className="underline underline-offset-2 transition-colors hover:text-white/80">
                 see all pricing
               </a>
@@ -173,7 +173,7 @@ export default function KeysFlatsPage() {
         <section aria-labelledby="keys-related" className="bg-sand-50 py-20 md:py-28">
           <div className="container-prose">
             <SectionHeading eyebrow="Other Trips" title="More water to fish." />
-            <div className="mt-10 grid gap-6 md:grid-cols-2">
+            <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               {RELATED.map((trip) => <TripCard key={trip.href} trip={trip} />)}
             </div>
             <p className="mt-8 text-sm text-ink-600">
@@ -217,9 +217,9 @@ export default function KeysFlatsPage() {
               image: `${site.url}/images/trips/keys-flats.jpg`,
               areaServed: ['Florida Keys', 'Upper Florida Keys', 'Middle Florida Keys'],
               offers: [
-                { name: '4-Hour Charter', price: 600, duration: '4-hour private trip, up to 2 anglers' },
-                { name: '6-Hour Charter', price: 700, duration: '6-hour private trip, up to 2 anglers' },
-                { name: '8-Hour Charter', price: 800, duration: '8-hour private trip, up to 2 anglers' },
+                { name: '4-Hour Charter', price: 650, duration: '4-hour private trip, up to 2 anglers' },
+                { name: '6-Hour Charter', price: 800, duration: '6-hour private trip, up to 2 anglers' },
+                { name: '8-Hour Charter', price: 900, duration: '8-hour private trip, up to 2 anglers' },
               ],
             })
           ),

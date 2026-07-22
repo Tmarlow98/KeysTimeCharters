@@ -5,6 +5,7 @@ const NAV_TRIPS = [
   { href: '/flamingo-fishing-charter', label: 'Flamingo Fishing Charter' },
   { href: '/florida-keys-flats-fishing', label: 'Florida Keys Flats Fishing' },
   { href: '/backcountry-fishing-everglades', label: 'Backcountry Fishing' },
+  { href: '/lobster-bullynetting-charter', label: 'Lobster Bullynetting' },
 ];
 
 const NAV_INFO = [
@@ -27,7 +28,7 @@ export default function Footer() {
           </p>
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-white/70">
             Private flats and backcountry fishing charters in the Florida Keys and
-            Everglades National Park. Tarpon, bonefish, snook, and redfish — guided by a
+            Everglades National Park. Tarpon, snook, and redfish — guided by a
             local who fishes here year round.
           </p>
 

@@ -6,9 +6,10 @@ import { site } from '@/lib/site';
 
 const NAV = [
   { href: '/flamingo-fishing-charter', label: 'Flamingo' },
-  { href: '/florida-keys-flats-fishing', label: 'Flats Fishing' },
+  { href: '/florida-keys-flats-fishing', label: 'Flats' },
   { href: '/backcountry-fishing-everglades', label: 'Backcountry' },
-  { href: '/meet-your-captain', label: 'Your Guide' },
+  { href: '/lobster-bullynetting-charter', label: 'Lobster' },
+  { href: '/meet-your-captain', label: 'Guide' },
   { href: '/pricing', label: 'Pricing' },
   { href: '/fishing-reports', label: 'Reports' },
   { href: '/gallery', label: 'Gallery' },
@@ -41,7 +42,7 @@ export default function Header() {
 
         <nav
           aria-label="Primary"
-          className="hidden items-center gap-7 text-white/90 md:flex"
+          className="hidden items-center gap-6 text-white/90 lg:flex"
         >
           {NAV.map((item) => (
             <Link
@@ -63,7 +64,7 @@ export default function Header() {
           aria-label="Open menu"
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
-          className="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-full text-white transition hover:bg-white/10"
+          className="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-full text-white transition hover:bg-white/10"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -88,7 +89,7 @@ export default function Header() {
     {/* Mobile drawer — rendered outside <header> so it gets its own global z-index */}
     {open && (
       <div
-        className="fixed inset-0 top-16 z-[100] bg-sand-50 px-5 py-8 md:hidden overflow-y-auto"
+        className="fixed inset-0 top-16 z-[100] bg-sand-50 px-5 py-8 md:top-20 lg:hidden overflow-y-auto"
         role="dialog"
         aria-modal="true"
       >
