@@ -9,7 +9,7 @@ export const site = {
   legalName: 'Keys Time Charters, Inc.',
   tagline: 'Florida Keys & Flamingo Fishing Charters',
   description:
-    'Private flats and backcountry fishing charters in the Florida Keys and Everglades National Park. Tarpon, bonefish, snook, and redfish with a local guide.',
+    'Private flats and backcountry fishing charters in the Florida Keys and Everglades National Park. Tarpon, snook, and redfish with a local guide.',
 
   url: 'https://keystimecharters.com',
 

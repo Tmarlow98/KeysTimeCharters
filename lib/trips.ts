@@ -15,8 +15,8 @@ export const TRIPS: Trip[] = [
     title: 'Florida Keys Flats Fishing Charter',
     area: 'Upper & Middle Keys',
     blurb:
-      'Sight-fishing on hard sand and turtle grass — bonefish on the flats, permit on the edges, and shots at rolling tarpon when the season lines up.',
-    species: ['Bonefish', 'Tarpon', 'Permit'],
+      'Sight-fishing on hard sand and turtle grass — tarpon migrations, snook along the mangrove edges, and redfish tailing on the flats.',
+    species: ['Tarpon', 'Snook', 'Redfish'],
     image: '/images/snook-background.jpg',
     imagePosition: 'center 15%',
   },
@@ -28,5 +28,14 @@ export const TRIPS: Trip[] = [
       'Skinny water across Florida Bay basins, mangrove keys, and oyster bars. Perfect for anglers who want variety and a quieter, technical day.',
     species: ['Redfish', 'Snook', 'Trout'],
     image: '/images/redfish-background.jpg',
+  },
+  {
+    href: '/lobster-bullynetting-charter',
+    title: 'Lobster Bullynetting Charter',
+    area: 'Key Biscayne',
+    blurb:
+      'A nighttime hunt for Florida spiny lobster in Biscayne Bay — spotted with lights and netted right from the boat, no swimming required.',
+    species: ['Spiny Lobster'],
+    image: '/images/CaptainWithLobster.jpeg',
   },
 ];

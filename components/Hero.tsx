@@ -44,7 +44,7 @@ export default function Hero() {
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/85 md:text-xl">
             Private flats and backcountry trips out of the Florida Keys and Everglades
-            National Park. Sight-fishing tarpon, bonefish, snook, and redfish on the
+            National Park. Sight-fishing tarpon, snook, and redfish on the
             water we know best.
           </p>
 

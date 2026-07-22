@@ -24,14 +24,14 @@ import { sortedFishingReports } from '@/lib/fishing-reports';
 export const metadata: Metadata = {
   title: 'Keys Time Charters | Florida Keys & Flamingo Fishing Charters',
   description:
-    'Private Florida Keys and Flamingo fishing charters — flats, backcountry, and Everglades trips for tarpon, bonefish, snook, and redfish with a local guide.',
+    'Private Florida Keys and Flamingo fishing charters — flats, backcountry, and Everglades trips for tarpon, snook, and redfish with a local guide.',
   alternates: {
     canonical: site.url,
   },
   openGraph: {
     title: 'Keys Time Charters | Florida Keys & Flamingo Fishing Charters',
     description:
-      'Private flats and backcountry charters in the Florida Keys and Everglades National Park. Tarpon, bonefish, snook, and redfish with a local guide.',
+      'Private flats and backcountry charters in the Florida Keys and Everglades National Park. Tarpon, snook, and redfish with a local guide.',
     url: site.url,
     siteName: site.name,
     type: 'website',
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Keys Time Charters | Florida Keys & Flamingo Fishing Charters',
     description:
-      'Private flats and backcountry charters in the Florida Keys and Everglades. Tarpon, bonefish, snook, redfish.',
+      'Private flats and backcountry charters in the Florida Keys and Everglades. Tarpon, snook, redfish.',
     images: ['/images/og-cover.jpg'],
   },
   keywords: [
